@@ -136,7 +136,7 @@ database() cria extracoes, registros, baixas, relatorios e atendimentos em dados
 
 ### Verificação e distribuição
 
-tests cobre contratos locais sem inferência. scripts/testar_llm_real.py registra lotes com o modelo real; scripts/verificar_interface.py verifica o fluxo no navegador; scripts/testar_gestao_real.py registra relatórios e atendimentos adicionais com Gemini real. ci verifica inicialização limpa e o pacote Windows extraído. scripts/empacotar.py seleciona o projeto completo e detecta padrões de credenciais; source_files() fornece a seleção menor utilizada pelo portátil. scripts/construir_windows.py confere hashes do Python e do cliente Google oficiais e instala bibliotecas dentro do ZIP. O fluxo atual não executa `ci/publicar_release.py`, que aponta para o repositório anterior. Essas ferramentas não participam da análise comum de um lote.
+tests cobre contratos locais sem inferência. scripts/testar_llm_real.py registra lotes com o modelo real; scripts/verificar_interface.py verifica o fluxo no navegador; scripts/testar_gestao_real.py registra relatórios e atendimentos adicionais com Gemini real. ci verifica inicialização limpa e o pacote Windows extraído. scripts/empacotar.py seleciona o projeto completo e detecta padrões de credenciais; source_files() fornece a seleção menor utilizada pelo portátil. scripts/construir_windows.py confere hashes do Python e do cliente Google oficiais e instala bibliotecas dentro do ZIP. Não há publicação automática. O script original `ci/publicar_release.py` aponta para o repositório anterior. Essas ferramentas não participam da análise comum de um lote.
 
 ### Rotas HTTP
 

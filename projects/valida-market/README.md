@@ -142,7 +142,7 @@ database() creates extracoes, registros, baixas, relatorios and atendimentos in 
 
 ### Verification and distribution
 
-tests covers local contracts without inference. scripts/testar_llm_real.py records real-model batches; scripts/verificar_interface.py verifies the browser workflow; scripts/testar_gestao_real.py records additional real-model report and customer-service cases. ci checks clean startup and the extracted Windows package. scripts/empacotar.py selects the complete project and scans credential patterns; source_files() supplies the smaller runtime selection used by the portable builder. scripts/construir_windows.py verifies pinned official Python and Google client hashes and installs libraries inside the ZIP. The current workflow skips `ci/publicar_release.py`, which targets the previous repository. None of these support scripts runs during ordinary lot analysis.
+tests covers local contracts without inference. scripts/testar_llm_real.py records real-model batches; scripts/verificar_interface.py verifies the browser workflow; scripts/testar_gestao_real.py records additional real-model report and customer-service cases. ci checks clean startup and the extracted Windows package. scripts/empacotar.py selects the complete project and scans credential patterns; source_files() supplies the smaller runtime selection used by the portable builder. scripts/construir_windows.py verifies pinned official Python and Google client hashes and installs libraries inside the ZIP. There is no automated release step. The original script `ci/publicar_release.py` targets the previous repository. None of these support scripts runs during ordinary lot analysis.
 
 ### HTTP routes
 

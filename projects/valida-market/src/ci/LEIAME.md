@@ -19,4 +19,4 @@ Arquivo fonte: [verificar_inicio.py](verificar_inicio.py)
 
 Arquivo fonte: [verificar_portatil_windows.py](verificar_portatil_windows.py)
 
-O fluxo atual apenas valida e empacota o projeto. O script de publicação original aponta para o repositório antigo e não é executado.
+O script de publicação original aponta para o repositório antigo. Este repositório não possui um fluxo automático de validação ou publicação.

@@ -19,4 +19,4 @@ Source file: [verificar_inicio.py](verificar_inicio.py)
 
 Source file: [verificar_portatil_windows.py](verificar_portatil_windows.py)
 
-The current workflow only validates and packages the project. The original release script targets the old repository and is disabled in this workflow.
+The original release script targets the old repository. This repository has no automated validation or release workflow.
